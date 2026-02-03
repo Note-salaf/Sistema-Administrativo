@@ -3,6 +3,7 @@ Projeto desenvolvido para fins de estudo, com apoio de ferramentas de IA para ge
 🖥️ Sistema Administrativo – Front-end (HTML, CSS e JS)
 
 Demo: https://note-salaf.github.io/Sistema-Administrativo/
+
 Este projeto consiste na criação de uma tela de sistema administrativo web, desenvolvida com foco em aprendizado de front-end e boas práticas iniciais.
 
 A ideia principal é construir uma base sólida usando HTML semântico, CSS organizado e JavaScript básico, sem recorrer a frameworks neste primeiro momento.
@@ -69,3 +70,4 @@ migração para frameworks (React, por exemplo)
 
 
 Este projeto é voltado para estudo e aprendizado, priorizando clareza e boas decisões técnicas no momento certo, em vez de otimizações ou abstrações avançadas.
+
