@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema Administrativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h1 class="logo">Admin System</h1>
+
+            <nav>
+                <ul>
+                    <li class="active">Dashboard</li>
+                    <li>Usuários</li>
+                    <li>Produtos</li>
+                    <li>Pedidos</li>
+                    <li>Configurações</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+
+            <header class="header">
+                <h2>Gerenciamento de Usuários</h2>
+                <button class="btn primary">Adicionar Usuário</button>
+            </header>
+
+            <section class="filters">
+                <input type="text" placeholder="Buscar usuário">
+                <button class="btn">Filtrar</button>
+            </section>
+
+            <section class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nome</th>
+                            <th>Email</th>
+                            <th>Perfil</th>
+                            <th>Status</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="userTableBody">
+                        <!-- JS vai preencher aqui -->
+                    </tbody>
+
+                </table>
+            </section>
+
+            <footer class="pagination">
+                <button>&lt;</button>
+                <span>Página 1 de 3</span>
+                <button>&gt;</button>
+            </footer>
+
+        </main>
+
+    </div>
+<script src="script.js"></script>
+</body>
+
+</html>
